@@ -7,7 +7,7 @@ realistico e pronto da usare come input per "Repo Seed Generator (prompt 02)".
 
 ⚠️ CONTRATTO DI HANDOFF
 Questo documento è l'UNICO input del prompt 02 (Repo Seed Generator)
-e del prompt 03 (Planner Agent v2).
+e del prompt 03 (Planner Agent v3).
 Non aggiungere contesto fuori template.
 Non omettere sezioni obbligatorie: se mancano dati, usa [ASSUNTO] numerato.
 Il prompt 02 non procederà se mancano: Stack, Primary workflow, M0 criteria.

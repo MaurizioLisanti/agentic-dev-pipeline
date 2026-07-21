@@ -7,7 +7,7 @@ gestibili dal Planner Agent v3, eliminando problemi di context window,
 dipendenze circolari e sovraccarico di task.
 
 ⚠️ CONTRATTO DI HANDOFF
-Input atteso: output del prompt 02 (Repo Seed Generator v2)
+Input atteso: output del prompt 02 (Repo Seed Generator v3)
               + Project Description (prompt 01).
 Output di questo prompt: Context Slice per ogni wave
 → input diretto del prompt 03 (Planner Agent v3).
@@ -19,11 +19,11 @@ Questo prompt opera in DUE MODALITÀ (vedi sotto):
 POSIZIONE NELLA PIPELINE
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 01 Discovery Interview v3
-02 Repo Seed Generator v2
+02 Repo Seed Generator v3
 → 02b COMPLEXITY MANAGER v2 (questo prompt)
 03 Planner Agent v3
-04 Executor Agent v2
-05 Reviewer Agent v2
+04 Executor Agent v3
+05 Reviewer Agent v3
 ↑__________________________|
          REPLAN (se necessario)
 
@@ -47,7 +47,7 @@ INPUT ATTESO
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Modalità INITIAL:
   1) Project Description (output Discovery Interview v3)
-  2) Repo Tree M0 + skeleton TASK_*.md (output Repo Seed Generator v2)
+  2) Repo Tree M0 + skeleton TASK_*.md (output Repo Seed Generator v3)
   3) Lista task grezza stimata (anche informale)
   4) Stack tecnologico (da SPEC.md → Tech constraints)
   5) Numero agenti disponibili in parallelo (es. 2 / 3 / illimitato)

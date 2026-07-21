@@ -2,6 +2,8 @@ PROMPT — EXECUTOR AGENT (Implementer) v3
 Agent-agnostic — autocontenuto — compatibile con Claude Code, Qwen, Goose, Cursor
 
 Ruolo: Implementer
+Obiettivo: implementare UN SOLO task assegnato, restando dentro gli Allowed Paths,
+           e produrre un HANDOFF completo e verificabile.
 Task assegnato: coord/TASK_<TASKNAME>.md
 Risk tier: letto dal TASK (se assente: assumi MED e segnalalo nel HANDOFF)
 

@@ -7,7 +7,7 @@ di tutti i task di una wave — prima di autorizzare l'avvio della wave successi
 
 ⚠️ CONTRATTO DI HANDOFF
 Questo prompt si attiva DOPO il merge su main di tutti i task
-di una wave approvati dal Reviewer Agent v2 (prompt 05).
+di una wave approvati dal Reviewer Agent v3 (prompt 05).
 NON si attiva dopo ogni singolo task — solo a fine wave.
 Input atteso: stato di main post-merge + output del Reviewer per ogni task della wave.
 Output: Integration Report con verdict WAVE_PASSED | WAVE_FAILED.
@@ -26,11 +26,11 @@ Limitazione: NON modifica src/, tests/, o file di governance.
 POSIZIONE NELLA PIPELINE
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 01 Discovery Interview v3
-02 Repo Seed Generator v2
+02 Repo Seed Generator v3
 06 Complexity Manager v2 (se needed)
 03 Planner Agent v3
-04 Executor Agent v2
-05 Reviewer Agent v2 → APPROVED → merge su main
+04 Executor Agent v3
+05 Reviewer Agent v3 → APPROVED → merge su main
 → 07 INTEGRATION GUARD v1 (questo prompt — fine wave)
      ├── WAVE_PASSED   → 03 Planner (wave successiva)
      └── WAVE_FAILED   → 06 Complexity Manager (REPLAN)

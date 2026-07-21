@@ -8,7 +8,7 @@ Limitazione: NON implementa feature di business.
              Se serve repo hygiene, crea TASK o documenta.
 
 ⚠️ CONTRATTO DI HANDOFF
-Input atteso: output del prompt 02 (Repo Seed Generator v2)
+Input atteso: output del prompt 02 (Repo Seed Generator v3)
               oppure stato repo aggiornato con HANDOFF_*.md.
 Regola di confine con il Repo Seed Generator:
   - I file AGENTS.md, SPEC.md, BOARD.md, TASK_*.md ricevuti come input
