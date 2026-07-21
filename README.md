@@ -1,5 +1,7 @@
 # Agentic Development Pipeline
 
+[![Pipeline Contract](https://github.com/MaurizioLisanti/agentic-dev-pipeline/actions/workflows/validate.yml/badge.svg)](https://github.com/MaurizioLisanti/agentic-dev-pipeline/actions/workflows/validate.yml)
+
 **A governance framework for shipping production software with AI agents — with hard quality gates, risk-based model routing, and full auditability.**
 
 > Everyone writes code with AI now. That's the floor, not the ceiling. The hard part isn't *generating* code — it's *trusting* it. This is a repeatable system for building production-grade software with AI agents, where nothing reaches `main` without passing automated gates and human review, and every line traces back to a task, a decision, and a reviewer.
