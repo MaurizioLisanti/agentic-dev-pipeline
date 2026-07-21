@@ -1,0 +1,40 @@
+name: Pipeline Contract
+
+# This repository prescribes hard quality gates for AI-generated code.
+# The same discipline is applied here, to the pipeline's own artifacts:
+# every push and pull request must pass the contract validator before merge.
+#
+# continue-on-error is intentionally NOT set on any step. A failing gate
+# blocks the merge — that is the entire point of the methodology.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  contract:
+    name: Validate pipeline contract
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # Gates enforced (see scripts/validate_pipeline.py):
+      #   JSON       — every JSON template parses
+      #   NAMING     — prompt filenames follow PROMPT_NN_<slug>_vN.md, no gaps
+      #   STRUCTURE  — each prompt declares its version and an Obiettivo
+      #   DRIFT      — cross-references cite the version actually on disk
+      #   LINK       — relative Markdown links resolve
+      - name: Validate pipeline contract
+        run: python scripts/validate_pipeline.py
