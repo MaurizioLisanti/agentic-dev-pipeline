@@ -81,11 +81,12 @@ A single `STATE.json` is the source of truth: the full task graph (`blocked_by` 
 
 ## Proof: built with this pipeline
 
-This isn't theory. It produced **[sdi-ops-monitor](https://github.com/MaurizioLisanti/sdi-ops-monitor)** — a production-grade observability service for Italian e-invoicing (SDI / FatturaPA) flows, built in structured waves:
+This isn't theory. It produced **[sdi-ops-monitor](https://github.com/MaurizioLisanti/sdi-ops-monitor)** — a production-ready observability service for Italian e-invoicing (SDI / FatturaPA) flows, built in structured waves:
 
-- PHP 8.2 / CakePHP 5 / MySQL 8.0 on AWS
+- PHP 8.2 / CakePHP 5 / MySQL 8.0, with full AWS Elastic Beanstalk configuration (portfolio project, not currently deployed)
 - Security-reviewed HTTP Basic Auth (constant-time comparison, fail-closed) and SNS signature validation with SSRF protection
-- 30+ automated tests, structured JSON logging with correlation IDs
+- 86 automated PHPUnit tests, PHPStan and PHPCS as blocking CI gates, structured JSON logging with correlation IDs
+- CI on PHP 8.2, 8.3 and 8.4, with a runtime check against the PHP2Shell vulnerabilities
 - Every feature shipped through the gate sequence above
 
 The methodology and the product reinforce each other: one repo proves the *what*, this one proves the *how*.
