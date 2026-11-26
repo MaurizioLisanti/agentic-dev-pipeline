@@ -89,7 +89,9 @@ This isn't theory. It produced **[sdi-ops-monitor](https://github.com/MaurizioLi
 - CI on PHP 8.2, 8.3 and 8.4, with a runtime check against the PHP2Shell vulnerabilities
 - Every feature shipped through the gate sequence above
 
-The methodology and the product reinforce each other: one repo proves the *what*, this one proves the *how*.
+It also produced **[fatturapa-mcp-server](https://github.com/MaurizioLisanti/fatturapa-mcp-server)** — an MCP server for Italian e-invoicing, released on PyPI and listed in the official MCP Registry.
+
+The methodology and the products reinforce each other: those repos prove the *what*, this one proves the *how*.
 
 ---
 
